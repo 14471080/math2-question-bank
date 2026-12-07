@@ -1,0 +1,30 @@
+name: update-question-bank
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-bank.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and expand question bank
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/Vz1UF1zyz4" -o /tmp/bank.zip
+          mkdir -p /tmp/bank
+          unzip -o -q /tmp/bank.zip -d /tmp/bank
+          cp -a /tmp/bank/. .
+      - name: Commit and push
+        run: |
+          git config user.name "question-bank-bot"
+          git config user.email "question-bank-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "Update question bank: split inline choice options, mark unverified items (132)"; git push; fi
