@@ -1,0 +1,323 @@
+{
+  "repository": "14471080/math2-question-bank",
+  "default_branch": "main",
+  "updated_at": "2026-12-08",
+  "total_questions": 4393,
+  "subjects": [
+    {
+      "name": "高等数学",
+      "code_prefix": "GS",
+      "question_count": 2858,
+      "index_file": "calculus/index.md",
+      "index_raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/index.md"
+    },
+    {
+      "name": "线性代数",
+      "code_prefix": "XD",
+      "question_count": 1535,
+      "index_file": "linear_algebra/index.md",
+      "index_raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/index.md"
+    }
+  ],
+  "chapters": [
+    {
+      "subject": "高等数学",
+      "chapter": "函数、极限与连续",
+      "chapter_code": "GS-JX",
+      "question_count": 431,
+      "first_question_id": "GS-JX-0001",
+      "last_question_id": "GS-JX-0431",
+      "files": [
+        {
+          "file": "calculus/01-function-limit-continuity.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/01-function-limit-continuity.md",
+          "bytes": 296212
+        }
+      ],
+      "suspicious_count": 0,
+      "original_chapters": 14,
+      "original_topics": 84
+    },
+    {
+      "subject": "高等数学",
+      "chapter": "一元函数微分学",
+      "chapter_code": "GS-WF",
+      "question_count": 549,
+      "first_question_id": "GS-WF-0001",
+      "last_question_id": "GS-WF-0549",
+      "files": [
+        {
+          "file": "calculus/02-differential-calculus.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/02-differential-calculus.md",
+          "bytes": 375323
+        }
+      ],
+      "suspicious_count": 9,
+      "original_chapters": 21,
+      "original_topics": 98
+    },
+    {
+      "subject": "高等数学",
+      "chapter": "一元函数积分学",
+      "chapter_code": "GS-JF",
+      "question_count": 762,
+      "first_question_id": "GS-JF-0001",
+      "last_question_id": "GS-JF-0762",
+      "files": [
+        {
+          "file": "calculus/03-integral-calculus-part-01.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-01.md",
+          "bytes": 266446
+        },
+        {
+          "file": "calculus/03-integral-calculus-part-02.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-02.md",
+          "bytes": 265051
+        }
+      ],
+      "suspicious_count": 23,
+      "original_chapters": 22,
+      "original_topics": 110
+    },
+    {
+      "subject": "高等数学",
+      "chapter": "微分方程",
+      "chapter_code": "GS-FC",
+      "question_count": 294,
+      "first_question_id": "GS-FC-0001",
+      "last_question_id": "GS-FC-0294",
+      "files": [
+        {
+          "file": "calculus/04-differential-equations.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/04-differential-equations.md",
+          "bytes": 201878
+        }
+      ],
+      "suspicious_count": 2,
+      "original_chapters": 16,
+      "original_topics": 91
+    },
+    {
+      "subject": "高等数学",
+      "chapter": "中值定理",
+      "chapter_code": "GS-ZZ",
+      "question_count": 184,
+      "first_question_id": "GS-ZZ-0001",
+      "last_question_id": "GS-ZZ-0184",
+      "files": [
+        {
+          "file": "calculus/05-mean-value-theorems.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/05-mean-value-theorems.md",
+          "bytes": 123326
+        }
+      ],
+      "suspicious_count": 6,
+      "original_chapters": 14,
+      "original_topics": 67
+    },
+    {
+      "subject": "高等数学",
+      "chapter": "多元函数微分学",
+      "chapter_code": "GS-DY",
+      "question_count": 331,
+      "first_question_id": "GS-DY-0001",
+      "last_question_id": "GS-DY-0331",
+      "files": [
+        {
+          "file": "calculus/06-multivariable-calculus.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/06-multivariable-calculus.md",
+          "bytes": 239148
+        }
+      ],
+      "suspicious_count": 0,
+      "original_chapters": 15,
+      "original_topics": 77
+    },
+    {
+      "subject": "高等数学",
+      "chapter": "二重积分",
+      "chapter_code": "GS-EJ",
+      "question_count": 307,
+      "first_question_id": "GS-EJ-0001",
+      "last_question_id": "GS-EJ-0307",
+      "files": [
+        {
+          "file": "calculus/07-double-integrals.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/07-double-integrals.md",
+          "bytes": 208508
+        }
+      ],
+      "suspicious_count": 7,
+      "original_chapters": 13,
+      "original_topics": 63
+    },
+    {
+      "subject": "线性代数",
+      "chapter": "行列式",
+      "chapter_code": "XD-HLS",
+      "question_count": 192,
+      "first_question_id": "XD-HLS-0001",
+      "last_question_id": "XD-HLS-0192",
+      "files": [
+        {
+          "file": "linear_algebra/01-determinant.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/01-determinant.md",
+          "bytes": 130757
+        }
+      ],
+      "suspicious_count": 0,
+      "original_chapters": 11,
+      "original_topics": 46
+    },
+    {
+      "subject": "线性代数",
+      "chapter": "矩阵",
+      "chapter_code": "XD-JZ",
+      "question_count": 277,
+      "first_question_id": "XD-JZ-0001",
+      "last_question_id": "XD-JZ-0277",
+      "files": [
+        {
+          "file": "linear_algebra/02-matrix.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/02-matrix.md",
+          "bytes": 195409
+        }
+      ],
+      "suspicious_count": 5,
+      "original_chapters": 15,
+      "original_topics": 62
+    },
+    {
+      "subject": "线性代数",
+      "chapter": "向量与方程组",
+      "chapter_code": "XD-XL",
+      "question_count": 451,
+      "first_question_id": "XD-XL-0001",
+      "last_question_id": "XD-XL-0451",
+      "files": [
+        {
+          "file": "linear_algebra/03-vector-and-linear-equations.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/03-vector-and-linear-equations.md",
+          "bytes": 387998
+        }
+      ],
+      "suspicious_count": 1,
+      "original_chapters": 18,
+      "original_topics": 75
+    },
+    {
+      "subject": "线性代数",
+      "chapter": "特征值与相似",
+      "chapter_code": "XD-TZZ",
+      "question_count": 357,
+      "first_question_id": "XD-TZZ-0001",
+      "last_question_id": "XD-TZZ-0357",
+      "files": [
+        {
+          "file": "linear_algebra/04-eigenvalues.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/04-eigenvalues.md",
+          "bytes": 280118
+        }
+      ],
+      "suspicious_count": 1,
+      "original_chapters": 18,
+      "original_topics": 63
+    },
+    {
+      "subject": "线性代数",
+      "chapter": "二次型",
+      "chapter_code": "XD-ECX",
+      "question_count": 258,
+      "first_question_id": "XD-ECX-0001",
+      "last_question_id": "XD-ECX-0258",
+      "files": [
+        {
+          "file": "linear_algebra/05-quadratic-form.md",
+          "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/05-quadratic-form.md",
+          "bytes": 200530
+        }
+      ],
+      "suspicious_count": 0,
+      "original_chapters": 19,
+      "original_topics": 58
+    }
+  ],
+  "all_questions_files": [
+    {
+      "file": "all_questions_part_01.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_01.md",
+      "first_question_id": "GS-JX-0001",
+      "last_question_id": "GS-WF-0139",
+      "question_count": 570
+    },
+    {
+      "file": "all_questions_part_02.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_02.md",
+      "first_question_id": "GS-WF-0140",
+      "last_question_id": "GS-JF-0168",
+      "question_count": 578
+    },
+    {
+      "file": "all_questions_part_03.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_03.md",
+      "first_question_id": "GS-JF-0169",
+      "last_question_id": "GS-JF-0745",
+      "question_count": 577
+    },
+    {
+      "file": "all_questions_part_04.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_04.md",
+      "first_question_id": "GS-JF-0746",
+      "last_question_id": "GS-DY-0075",
+      "question_count": 570
+    },
+    {
+      "file": "all_questions_part_05.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_05.md",
+      "first_question_id": "GS-DY-0076",
+      "last_question_id": "XD-HLS-0011",
+      "question_count": 574
+    },
+    {
+      "file": "all_questions_part_06.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_06.md",
+      "first_question_id": "XD-HLS-0012",
+      "last_question_id": "XD-XL-0087",
+      "question_count": 545
+    },
+    {
+      "file": "all_questions_part_07.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_07.md",
+      "first_question_id": "XD-XL-0088",
+      "last_question_id": "XD-TZZ-0116",
+      "question_count": 480
+    },
+    {
+      "file": "all_questions_part_08.md",
+      "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_08.md",
+      "first_question_id": "XD-TZZ-0117",
+      "last_question_id": "XD-ECX-0258",
+      "question_count": 499
+    }
+  ],
+  "suspicious_count": 54,
+  "reports": {
+    "import_report": "reports/import_report.md",
+    "suspicious_items": "reports/suspicious_items.md",
+    "import_report_raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/reports/import_report.md",
+    "suspicious_items_raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/reports/suspicious_items.md"
+  },
+  "id_format": "<科目代码>-<章节代码>-<四位流水号>",
+  "reading_order": [
+    "manifest.json",
+    "README.md",
+    "calculus/index.md 或 linear_algebra/index.md",
+    "对应章节 Markdown",
+    "需要全库检索时读取 all_questions_part_*.md"
+  ],
+  "notes": [
+    "所有 raw_url 均为公开仓库匿名可读链接",
+    "解析文本原资料未提供",
+    "状态为“待核验”的题目不得自行补全"
+  ]
+}
