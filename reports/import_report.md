@@ -68,30 +68,30 @@
 
 | 文件 | 大小 |
 | --- | --- |
-| `all_questions_part_01.md` | 388.9 KB |
-| `all_questions_part_02.md` | 388.6 KB |
-| `all_questions_part_03.md` | 388.6 KB |
-| `all_questions_part_04.md` | 388.7 KB |
-| `all_questions_part_05.md` | 388.2 KB |
-| `all_questions_part_06.md` | 388.6 KB |
-| `all_questions_part_07.md` | 388.4 KB |
-| `all_questions_part_08.md` | 385.7 KB |
-| `calculus/01-function-limit-continuity.md` | 289.4 KB |
-| `calculus/02-differential-calculus.md` | 367.0 KB |
-| `calculus/03-integral-calculus-part-01.md` | 259.7 KB |
-| `calculus/03-integral-calculus-part-02.md` | 259.6 KB |
-| `calculus/04-differential-equations.md` | 197.1 KB |
-| `calculus/05-mean-value-theorems.md` | 120.4 KB |
-| `calculus/06-multivariable-calculus.md` | 233.5 KB |
-| `calculus/07-double-integrals.md` | 203.9 KB |
+| `all_questions_part_01.md` | 405.1 KB |
+| `all_questions_part_02.md` | 404.8 KB |
+| `all_questions_part_03.md` | 404.8 KB |
+| `all_questions_part_04.md` | 404.9 KB |
+| `all_questions_part_05.md` | 404.9 KB |
+| `all_questions_part_06.md` | 404.8 KB |
+| `all_questions_part_07.md` | 404.8 KB |
+| `all_questions_part_08.md` | 400.4 KB |
+| `calculus/01-function-limit-continuity.md` | 301.6 KB |
+| `calculus/02-differential-calculus.md` | 383.5 KB |
+| `calculus/03-integral-calculus-part-01.md` | 272.2 KB |
+| `calculus/03-integral-calculus-part-02.md` | 271.1 KB |
+| `calculus/04-differential-equations.md` | 205.7 KB |
+| `calculus/05-mean-value-theorems.md` | 126.0 KB |
+| `calculus/06-multivariable-calculus.md` | 242.9 KB |
+| `calculus/07-double-integrals.md` | 212.9 KB |
 | `calculus/index.md` | 2.3 KB |
-| `linear_algebra/01-determinant.md` | 128.6 KB |
-| `linear_algebra/02-matrix.md` | 193.6 KB |
-| `linear_algebra/03-vector-and-linear-equations.md` | 382.3 KB |
-| `linear_algebra/04-eigenvalues.md` | 275.8 KB |
-| `linear_algebra/05-quadratic-form.md` | 197.1 KB |
+| `linear_algebra/01-determinant.md` | 134.0 KB |
+| `linear_algebra/02-matrix.md` | 201.5 KB |
+| `linear_algebra/03-vector-and-linear-equations.md` | 395.1 KB |
+| `linear_algebra/04-eigenvalues.md` | 286.0 KB |
+| `linear_algebra/05-quadratic-form.md` | 204.5 KB |
 | `linear_algebra/index.md` | 1.4 KB |
-| `reports/suspicious_items.md` | 14.8 KB |
+| `reports/suspicious_items.md` | 18.3 KB |
 
 ## 六、无法处理的文件及原因
 
@@ -105,10 +105,31 @@
 - 固定 ID 唯一性：4393 个 ID，无重复。
 - 各文件题数与 manifest/README 一致性：一致（逐章核对）。
 - manifest.json：JSON 语法校验通过。
-- 文件体积：单文件最大 389 KB，均小于 500 KB（超出者已按顺序分卷）。
+- 文件体积：单文件最大 405 KB，均小于 500 KB（超出者已按顺序分卷）。
 - 公式：全部由 `data-tex` 原始 LaTeX 还原，未使用图片替代可转换公式；`$` 配对已逐题检查。
 
-## 八、增量更新约定
+## 八、GitHub Pages 兼容性部署
+
+- 部署来源：`main` 分支根目录（Branch: main / folder: /），仓库根目录放置 `.nojekyll`，关闭 Jekyll 处理，文件按原样静态返回。
+- 站点地址：https://14471080.github.io/math2-question-bank/
+- 静态直链：`https://14471080.github.io/math2-question-bank/` + 仓库内相对路径（如 `/manifest.json`、`/calculus/index.md`）。
+- 不依赖 JavaScript、动态渲染、GitHub Pages 主题或第三方接口；`manifest.json` 以 `application/json` 返回，`*.md` 以文本类型返回。
+- 匿名访问测试结果见 [reports/pages_verification.md](pages_verification.md)。
+
+## 九、二进制图片与连接器能力边界
+
+- **当前 GitHub 连接器无法提交二进制文件**：其文件写入接口（`create_or_update_file` / `push_files`）的 `content` 参数只接受文本，服务端统一按文本编码后写入，无法承载 PNG/JPG 字节流。
+- 这不代表 GitHub 仓库不支持二进制文件（GitHub 本身完全支持），只是当前连接器的写入能力边界。
+- 因此压缩包内 44 处 base64 内嵌图片（分布在 37 道题）本次没有写入仓库；对应题目已标注 `状态：待核验`、`可用于刷题：否`，并在 [reports/suspicious_items.md](suspicious_items.md) 中逐题登记固定 ID、来源文件、原页面题号与图片序号。
+- 后续可在具备二进制写入通道（如本地 git push、或用户授权 token 的 git 操作）时，按上述清单把图片导出为 `assets/questions/<固定ID>-<序号>.png`，并把题目内的占位文本替换为相对路径引用。
+
+## 十、默认刷题排除范围
+
+- `manifest.json` 新增 `excluded_from_practice` 字段（37 个题号）与 `excluded_from_practice_count`。
+- 这些题统一为 `状态：待核验`、`可用于刷题：否`、`原因：关键图片缺失，题目暂不可完整作答`。
+- 抽题规则：默认必须排除；仅当用户明确要求查看待核验题时才可返回。
+
+## 十一、增量更新约定
 
 1. 再次导入前先读 `manifest.json` 与各章节文件，收集已有固定 ID。
 2. 以「章节 + 原始题号 + 题干特征」三元组判定是否为已有题目；命中则原地更新内容，ID 不变。

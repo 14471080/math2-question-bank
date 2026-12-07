@@ -31,7 +31,7 @@
         {
           "file": "calculus/01-function-limit-continuity.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/01-function-limit-continuity.md",
-          "bytes": 296363,
+          "bytes": 308862,
           "question_count": 431,
           "first_question_id": "GS-JX-0001",
           "last_question_id": "GS-JX-0431"
@@ -52,7 +52,7 @@
         {
           "file": "calculus/02-differential-calculus.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/02-differential-calculus.md",
-          "bytes": 375805,
+          "bytes": 392662,
           "question_count": 549,
           "first_question_id": "GS-WF-0001",
           "last_question_id": "GS-WF-0549"
@@ -73,17 +73,17 @@
         {
           "file": "calculus/03-integral-calculus-part-01.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-01.md",
-          "bytes": 265882,
-          "question_count": 386,
+          "bytes": 278737,
+          "question_count": 388,
           "first_question_id": "GS-JF-0001",
-          "last_question_id": "GS-JF-0386"
+          "last_question_id": "GS-JF-0388"
         },
         {
           "file": "calculus/03-integral-calculus-part-02.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-02.md",
-          "bytes": 265802,
-          "question_count": 376,
-          "first_question_id": "GS-JF-0387",
+          "bytes": 277616,
+          "question_count": 374,
+          "first_question_id": "GS-JF-0389",
           "last_question_id": "GS-JF-0762"
         }
       ],
@@ -102,7 +102,7 @@
         {
           "file": "calculus/04-differential-equations.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/04-differential-equations.md",
-          "bytes": 201878,
+          "bytes": 210638,
           "question_count": 294,
           "first_question_id": "GS-FC-0001",
           "last_question_id": "GS-FC-0294"
@@ -123,7 +123,7 @@
         {
           "file": "calculus/05-mean-value-theorems.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/05-mean-value-theorems.md",
-          "bytes": 123326,
+          "bytes": 129013,
           "question_count": 184,
           "first_question_id": "GS-ZZ-0001",
           "last_question_id": "GS-ZZ-0184"
@@ -144,7 +144,7 @@
         {
           "file": "calculus/06-multivariable-calculus.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/06-multivariable-calculus.md",
-          "bytes": 239148,
+          "bytes": 248747,
           "question_count": 331,
           "first_question_id": "GS-DY-0001",
           "last_question_id": "GS-DY-0331"
@@ -165,7 +165,7 @@
         {
           "file": "calculus/07-double-integrals.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/07-double-integrals.md",
-          "bytes": 208796,
+          "bytes": 218050,
           "question_count": 307,
           "first_question_id": "GS-EJ-0001",
           "last_question_id": "GS-EJ-0307"
@@ -186,7 +186,7 @@
         {
           "file": "linear_algebra/01-determinant.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/01-determinant.md",
-          "bytes": 131639,
+          "bytes": 137207,
           "question_count": 192,
           "first_question_id": "XD-HLS-0001",
           "last_question_id": "XD-HLS-0192"
@@ -207,7 +207,7 @@
         {
           "file": "linear_algebra/02-matrix.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/02-matrix.md",
-          "bytes": 198271,
+          "bytes": 206304,
           "question_count": 277,
           "first_question_id": "XD-JZ-0001",
           "last_question_id": "XD-JZ-0277"
@@ -228,7 +228,7 @@
         {
           "file": "linear_algebra/03-vector-and-linear-equations.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/03-vector-and-linear-equations.md",
-          "bytes": 391513,
+          "bytes": 404592,
           "question_count": 451,
           "first_question_id": "XD-XL-0001",
           "last_question_id": "XD-XL-0451"
@@ -249,7 +249,7 @@
         {
           "file": "linear_algebra/04-eigenvalues.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/04-eigenvalues.md",
-          "bytes": 282470,
+          "bytes": 292823,
           "question_count": 357,
           "first_question_id": "XD-TZZ-0001",
           "last_question_id": "XD-TZZ-0357"
@@ -270,7 +270,7 @@
         {
           "file": "linear_algebra/05-quadratic-form.md",
           "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/05-quadratic-form.md",
-          "bytes": 201880,
+          "bytes": 209362,
           "question_count": 258,
           "first_question_id": "XD-ECX-0001",
           "last_question_id": "XD-ECX-0258"
@@ -293,53 +293,94 @@
       "file": "all_questions_part_02.md",
       "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_02.md",
       "first_question_id": "GS-WF-0142",
-      "last_question_id": "GS-JF-0172",
-      "question_count": 580
+      "last_question_id": "GS-JF-0170",
+      "question_count": 578
     },
     {
       "file": "all_questions_part_03.md",
       "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_03.md",
-      "first_question_id": "GS-JF-0173",
-      "last_question_id": "GS-JF-0750",
-      "question_count": 578
+      "first_question_id": "GS-JF-0171",
+      "last_question_id": "GS-JF-0745",
+      "question_count": 575
     },
     {
       "file": "all_questions_part_04.md",
       "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_04.md",
-      "first_question_id": "GS-JF-0751",
-      "last_question_id": "GS-DY-0083",
-      "question_count": 573
+      "first_question_id": "GS-JF-0746",
+      "last_question_id": "GS-DY-0077",
+      "question_count": 572
     },
     {
       "file": "all_questions_part_05.md",
       "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_05.md",
-      "first_question_id": "GS-DY-0084",
-      "last_question_id": "XD-HLS-0021",
+      "first_question_id": "GS-DY-0078",
+      "last_question_id": "XD-HLS-0015",
       "question_count": 576
     },
     {
       "file": "all_questions_part_06.md",
       "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_06.md",
-      "first_question_id": "XD-HLS-0022",
-      "last_question_id": "XD-XL-0091",
-      "question_count": 539
+      "first_question_id": "XD-HLS-0016",
+      "last_question_id": "XD-XL-0087",
+      "question_count": 541
     },
     {
       "file": "all_questions_part_07.md",
       "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_07.md",
-      "first_question_id": "XD-XL-0092",
-      "last_question_id": "XD-TZZ-0119",
-      "question_count": 479
+      "first_question_id": "XD-XL-0088",
+      "last_question_id": "XD-TZZ-0118",
+      "question_count": 482
     },
     {
       "file": "all_questions_part_08.md",
       "raw_url": "https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_08.md",
-      "first_question_id": "XD-TZZ-0120",
+      "first_question_id": "XD-TZZ-0119",
       "last_question_id": "XD-ECX-0258",
-      "question_count": 496
+      "question_count": 497
     }
   ],
   "suspicious_count": 132,
+  "excluded_from_practice": [
+    "GS-WF-0372",
+    "GS-WF-0403",
+    "GS-WF-0404",
+    "GS-WF-0405",
+    "GS-WF-0515",
+    "GS-WF-0537",
+    "GS-WF-0538",
+    "GS-WF-0539",
+    "GS-JF-0113",
+    "GS-JF-0142",
+    "GS-JF-0428",
+    "GS-JF-0430",
+    "GS-JF-0584",
+    "GS-JF-0589",
+    "GS-JF-0591",
+    "GS-JF-0592",
+    "GS-JF-0593",
+    "GS-JF-0609",
+    "GS-JF-0689",
+    "GS-JF-0695",
+    "GS-JF-0696",
+    "GS-JF-0698",
+    "GS-JF-0701",
+    "GS-JF-0705",
+    "GS-JF-0712",
+    "GS-JF-0717",
+    "GS-JF-0718",
+    "GS-JF-0739",
+    "GS-JF-0740",
+    "GS-FC-0242",
+    "GS-FC-0293",
+    "GS-ZZ-0133",
+    "GS-ZZ-0134",
+    "GS-ZZ-0135",
+    "GS-EJ-0250",
+    "GS-EJ-0297",
+    "GS-EJ-0299"
+  ],
+  "excluded_from_practice_count": 37,
+  "practice_rule": "默认抽题必须排除 excluded_from_practice 中的题号；仅当用户明确要求查看待核验题时才可返回",
   "reports": {
     "import_report": "reports/import_report.md",
     "suspicious_items": "reports/suspicious_items.md",
