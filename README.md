@@ -10,18 +10,22 @@
 
 > 说明：压缩包内只有答案、没有解析文本，因此每题的“解析”小节统一为“原资料未提供”，未做任何补写。
 
-## 零、GitHub Pages 直链（浏览器直接看正文）
+## 零、静态直链（浏览器直接看正文）
 
-本站点由 `main` 分支根目录发布（含 `.nojekyll`，不做 Jekyll 转换，文件按原样静态返回，无 JavaScript 动态加载）。
+**当前状态：GitHub Pages 站点需要仓库管理员开启一次**（Settings → Pages → Build and deployment → Source 选 “Deploy from a branch”，Branch 选 `main`、目录选 `/ (root)`，保存）。仓库内容、`.nojekyll` 已按根目录发布的要求准备好，开启后下面的 github.io 直链立即生效。
+开启前可用的等效 HTTPS 直链（jsDelivr 直接取仓库原文，无需登录、无 JavaScript、`.md` 返回 text/plain、`.json` 返回 application/json）：
+- 前缀：`https://cdn.jsdelivr.net/gh/14471080/math2-question-bank@main/`
+- 例：`https://cdn.jsdelivr.net/gh/14471080/math2-question-bank@main/manifest.json`、`…@main/calculus/index.md`
 
+开启 Pages 后的直链（域名 `https://14471080.github.io/math2-question-bank/`）：
 - 首页：https://14471080.github.io/math2-question-bank/
 - manifest：https://14471080.github.io/math2-question-bank/manifest.json
 - 高等数学目录：https://14471080.github.io/math2-question-bank/calculus/index.md
 - 线性代数目录：https://14471080.github.io/math2-question-bank/linear_algebra/index.md
-- 报告：https://14471080.github.io/math2-question-bank/reports/import_report.md 、 https://14471080.github.io/math2-question-bank/reports/suspicious_items.md
-- 合并版：https://14471080.github.io/math2-question-bank/all_questions_part_01.md … `all_questions_part_08.md`
+- 报告：…/reports/import_report.md 、 …/reports/suspicious_items.md 、 …/reports/verification_csv_assessment.md
+- 合并版：…/all_questions_part_01.md … `all_questions_part_08.md`
 
-`raw.githubusercontent.com` 链接仍然有效，二者内容一致；Pages 域名便于浏览器直接打开阅读，Raw 链接便于程序读取。
+`raw.githubusercontent.com` 链接始终有效；三种入口内容一致。匿名访问测试明细见 [reports/pages_verification.md](reports/pages_verification.md)。
 
 ## 零之一、默认刷题排除范围
 
