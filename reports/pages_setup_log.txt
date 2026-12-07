@@ -1,0 +1,40 @@
+# Pages setup log
+
+repo: 14471080/math2-question-bank
+token permissions: contents/pages write
+
+## POST /pages
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/pages/pages#create-a-apiname-pages-site",
+  "status": "403"
+}
+
+HTTP:403
+
+## PUT /pages
+{
+  "message": "Resource not accessible by integration",
+  "documentation_url": "https://docs.github.com/rest/pages/pages#update-information-about-a-apiname-pages-site",
+  "status": "403"
+}
+
+HTTP:403
+
+## POST /pages/builds
+{
+  "message": "The repository does not have a GitHub Pages site. See https://docs.github.com/v3/repos/pages/",
+  "documentation_url": "https://docs.github.com/rest/pages/pages#request-a-apiname-pages-build",
+  "status": "403"
+}
+
+HTTP:403
+
+## GET /pages
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/pages/pages#get-a-apiname-pages-site",
+  "status": "404"
+}
+
+HTTP:404
