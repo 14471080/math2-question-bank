@@ -1,0 +1,5 @@
+# configure-pages attempt
+
+outcome: failure
+base_url: 
+origin: 
