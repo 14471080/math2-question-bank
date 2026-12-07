@@ -1,38 +1,29 @@
-name: try-enable-pages
-
+name: import-bank
 on:
+  workflow_dispatch:
   push:
-    branches: [main]
     paths:
       - '.github/workflows/import-bank.yml'
-
 permissions:
   contents: write
-  pages: write
-  id-token: write
-
 jobs:
-  enable:
+  import:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - id: cfg
-        continue-on-error: true
-        uses: actions/configure-pages@v5
         with:
-          enablement: true
-      - name: Record outcome
+          fetch-depth: 0
+      - name: Download and unpack
         run: |
-          {
-            echo "# configure-pages attempt"
-            echo
-            echo "outcome: ${{ steps.cfg.outcome }}"
-            echo "base_url: ${{ steps.cfg.outputs.base_url }}"
-            echo "origin: ${{ steps.cfg.outputs.origin }}"
-          } > reports/pages_configure_log.txt
-          cat reports/pages_configure_log.txt
-          git config user.name "question-bank-bot"
-          git config user.email "question-bank-bot@users.noreply.github.com"
-          git add reports/pages_configure_log.txt
-          git commit -m "chore: record configure-pages attempt" || true
-          git push || true
+          curl -sSL -o /tmp/bank.zip "https://aka.doubaocdn.com/s/hQqrLckvxI"
+          mkdir -p /tmp/bank && unzip -oq /tmp/bank.zip -d /tmp/bank
+          ls /tmp/bank | head
+      - name: Apply
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          cp -a /tmp/bank/. .
+          git config user.name "bank-bot"
+          git config user.email "bank-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "content: pages-ready docs + README static-link status" || echo "nothing to commit"
+          git push origin HEAD:main
