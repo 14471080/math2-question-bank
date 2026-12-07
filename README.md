@@ -6,7 +6,7 @@
 - 最近更新：2026-12-08
 - 题目总数：**4393**（高等数学 2858 / 线性代数 1535）
 - 章节数：12 个（高等数学 7 / 线性代数 5）
-- 待核验题目：54 条（明细见 [reports/suspicious_items.md](reports/suspicious_items.md)）
+- 待核验题目：132 条（明细见 [reports/suspicious_items.md](reports/suspicious_items.md)）
 
 > 说明：压缩包内只有答案、没有解析文本，因此每题的“解析”小节统一为“原资料未提供”，未做任何补写。
 
@@ -15,13 +15,13 @@
 | 章节 | 章节代码 | 题目数 | 待核验 | Markdown | Raw |
 | --- | --- | --- | --- | --- | --- |
 | 函数、极限与连续 | `GS-JX` | 431 | 0 | [calculus/01-function-limit-continuity.md](calculus/01-function-limit-continuity.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/01-function-limit-continuity.md) |
-| 一元函数微分学 | `GS-WF` | 549 | 9 | [calculus/02-differential-calculus.md](calculus/02-differential-calculus.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/02-differential-calculus.md) |
-| 一元函数积分学（1/2） | `GS-JF` | 762 | 23 | [calculus/03-integral-calculus-part-01.md](calculus/03-integral-calculus-part-01.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-01.md) |
-| 一元函数积分学（2/2） | `GS-JF` | 762 | 23 | [calculus/03-integral-calculus-part-02.md](calculus/03-integral-calculus-part-02.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-02.md) |
+| 一元函数微分学 | `GS-WF` | 549 | 12 | [calculus/02-differential-calculus.md](calculus/02-differential-calculus.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/02-differential-calculus.md) |
+| 一元函数积分学（分卷 1/2） | `GS-JF` | 386 | 24 | [calculus/03-integral-calculus-part-01.md](calculus/03-integral-calculus-part-01.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-01.md) |
+| 一元函数积分学（分卷 2/2） | `GS-JF` | 376 | 24 | [calculus/03-integral-calculus-part-02.md](calculus/03-integral-calculus-part-02.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/03-integral-calculus-part-02.md) |
 | 微分方程 | `GS-FC` | 294 | 2 | [calculus/04-differential-equations.md](calculus/04-differential-equations.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/04-differential-equations.md) |
 | 中值定理 | `GS-ZZ` | 184 | 6 | [calculus/05-mean-value-theorems.md](calculus/05-mean-value-theorems.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/05-mean-value-theorems.md) |
 | 多元函数微分学 | `GS-DY` | 331 | 0 | [calculus/06-multivariable-calculus.md](calculus/06-multivariable-calculus.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/06-multivariable-calculus.md) |
-| 二重积分 | `GS-EJ` | 307 | 7 | [calculus/07-double-integrals.md](calculus/07-double-integrals.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/07-double-integrals.md) |
+| 二重积分 | `GS-EJ` | 307 | 8 | [calculus/07-double-integrals.md](calculus/07-double-integrals.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/07-double-integrals.md) |
 
 科目目录：[calculus/index.md](calculus/index.md)　Raw：https://raw.githubusercontent.com/14471080/math2-question-bank/main/calculus/index.md
 
@@ -29,11 +29,11 @@
 
 | 章节 | 章节代码 | 题目数 | 待核验 | Markdown | Raw |
 | --- | --- | --- | --- | --- | --- |
-| 行列式 | `XD-HLS` | 192 | 0 | [linear_algebra/01-determinant.md](linear_algebra/01-determinant.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/01-determinant.md) |
-| 矩阵 | `XD-JZ` | 277 | 5 | [linear_algebra/02-matrix.md](linear_algebra/02-matrix.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/02-matrix.md) |
-| 向量与方程组 | `XD-XL` | 451 | 1 | [linear_algebra/03-vector-and-linear-equations.md](linear_algebra/03-vector-and-linear-equations.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/03-vector-and-linear-equations.md) |
-| 特征值与相似 | `XD-TZZ` | 357 | 1 | [linear_algebra/04-eigenvalues.md](linear_algebra/04-eigenvalues.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/04-eigenvalues.md) |
-| 二次型 | `XD-ECX` | 258 | 0 | [linear_algebra/05-quadratic-form.md](linear_algebra/05-quadratic-form.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/05-quadratic-form.md) |
+| 行列式 | `XD-HLS` | 192 | 6 | [linear_algebra/01-determinant.md](linear_algebra/01-determinant.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/01-determinant.md) |
+| 矩阵 | `XD-JZ` | 277 | 24 | [linear_algebra/02-matrix.md](linear_algebra/02-matrix.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/02-matrix.md) |
+| 向量与方程组 | `XD-XL` | 451 | 24 | [linear_algebra/03-vector-and-linear-equations.md](linear_algebra/03-vector-and-linear-equations.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/03-vector-and-linear-equations.md) |
+| 特征值与相似 | `XD-TZZ` | 357 | 17 | [linear_algebra/04-eigenvalues.md](linear_algebra/04-eigenvalues.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/04-eigenvalues.md) |
+| 二次型 | `XD-ECX` | 258 | 9 | [linear_algebra/05-quadratic-form.md](linear_algebra/05-quadratic-form.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/05-quadratic-form.md) |
 
 科目目录：[linear_algebra/index.md](linear_algebra/index.md)　Raw：https://raw.githubusercontent.com/14471080/math2-question-bank/main/linear_algebra/index.md
 
@@ -43,14 +43,14 @@
 
 | 卷 | 题号范围 | 题数 | 文件 | Raw |
 | --- | --- | --- | --- | --- |
-| 1/8 | `GS-JX-0001` – `GS-WF-0139` | 570 | [all_questions_part_01.md](all_questions_part_01.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_01.md) |
-| 2/8 | `GS-WF-0140` – `GS-JF-0168` | 578 | [all_questions_part_02.md](all_questions_part_02.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_02.md) |
-| 3/8 | `GS-JF-0169` – `GS-JF-0745` | 577 | [all_questions_part_03.md](all_questions_part_03.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_03.md) |
-| 4/8 | `GS-JF-0746` – `GS-DY-0075` | 570 | [all_questions_part_04.md](all_questions_part_04.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_04.md) |
-| 5/8 | `GS-DY-0076` – `XD-HLS-0011` | 574 | [all_questions_part_05.md](all_questions_part_05.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_05.md) |
-| 6/8 | `XD-HLS-0012` – `XD-XL-0087` | 545 | [all_questions_part_06.md](all_questions_part_06.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_06.md) |
-| 7/8 | `XD-XL-0088` – `XD-TZZ-0116` | 480 | [all_questions_part_07.md](all_questions_part_07.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_07.md) |
-| 8/8 | `XD-TZZ-0117` – `XD-ECX-0258` | 499 | [all_questions_part_08.md](all_questions_part_08.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_08.md) |
+| 1/8 | `GS-JX-0001` – `GS-WF-0141` | 572 | [all_questions_part_01.md](all_questions_part_01.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_01.md) |
+| 2/8 | `GS-WF-0142` – `GS-JF-0172` | 580 | [all_questions_part_02.md](all_questions_part_02.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_02.md) |
+| 3/8 | `GS-JF-0173` – `GS-JF-0750` | 578 | [all_questions_part_03.md](all_questions_part_03.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_03.md) |
+| 4/8 | `GS-JF-0751` – `GS-DY-0083` | 573 | [all_questions_part_04.md](all_questions_part_04.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_04.md) |
+| 5/8 | `GS-DY-0084` – `XD-HLS-0021` | 576 | [all_questions_part_05.md](all_questions_part_05.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_05.md) |
+| 6/8 | `XD-HLS-0022` – `XD-XL-0091` | 539 | [all_questions_part_06.md](all_questions_part_06.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_06.md) |
+| 7/8 | `XD-XL-0092` – `XD-TZZ-0119` | 479 | [all_questions_part_07.md](all_questions_part_07.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_07.md) |
+| 8/8 | `XD-TZZ-0120` – `XD-ECX-0258` | 496 | [all_questions_part_08.md](all_questions_part_08.md) | [raw](https://raw.githubusercontent.com/14471080/math2-question-bank/main/all_questions_part_08.md) |
 
 ## 四、固定题号规则
 
@@ -117,7 +117,7 @@ AC
 
 ## 六、待核验与可信度
 
-- 待核验 54 条：含内嵌图片 37 条（图形无法文本化）、原资料标注题干有误 8 条、原资料备注 17 条。
+- 待核验 132 条：含内嵌图片 37 条（图形无法文本化）、原资料标注题干有误 8 条、原资料备注 17 条。
 - 疑似重复 12 组（12 条超额），全部保留并登记，未删除任何题目。
 - 公式转换只使用原数据里的 `data-tex`，未凭渲染结果反推，也未用图片替代公式。
 

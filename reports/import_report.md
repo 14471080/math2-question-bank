@@ -48,15 +48,15 @@
 | --- | --- | --- |
 | 有答案 | 4393 | 全部题目均有答案（含“题干有误”等原资料结论） |
 | 有解析 | 0 | 压缩包内只有答案数据，未收录解析文本，统一写“原资料未提供” |
-| 有选项 | 1502 | 选择题保留 A/B/C/D 选项，无选项题目不生成“选项”小节 |
+| 有选项 | 1601 | 选择题保留 A/B/C/D 选项，无选项题目不生成“选项”小节 |
 | 缺题干 | 0 | — |
 | 缺选项（应为选择题但无选项） | 0 | 选择题全部含选项 |
 | 缺答案 | 0 | — |
 | 缺解析 | 4393 | 全部 |
-| 待核验 | 54 | 见 reports/suspicious_items.md |
+| 待核验 | 132 | 含内嵌图片 37、原资料标注有误 8、备注 17、选项未结构化 79，见 reports/suspicious_items.md |
 | 疑似重复（超额条目） | 12 | 共 12 组，保留全部并在报告中登记 |
 
-题型分布（按结构推断，非原资料标注）：选择题 1502、填空题 1121、证明题 338、其余解答题 1432。
+题型分布（按结构推断，非原资料标注）：选择题 1601、填空题 1120、证明题 338、其余解答题 1334。
 
 ## 四、关于压缩包内的 `题目核对表.csv`
 
@@ -68,30 +68,30 @@
 
 | 文件 | 大小 |
 | --- | --- |
-| `all_questions_part_01.md` | 386.9 KB |
-| `all_questions_part_02.md` | 387.3 KB |
-| `all_questions_part_03.md` | 387.4 KB |
-| `all_questions_part_04.md` | 386.9 KB |
-| `all_questions_part_05.md` | 386.9 KB |
-| `all_questions_part_06.md` | 387.0 KB |
-| `all_questions_part_07.md` | 386.9 KB |
-| `all_questions_part_08.md` | 384.6 KB |
-| `calculus/01-function-limit-continuity.md` | 289.3 KB |
-| `calculus/02-differential-calculus.md` | 366.5 KB |
-| `calculus/03-integral-calculus-part-01.md` | 260.2 KB |
-| `calculus/03-integral-calculus-part-02.md` | 258.8 KB |
+| `all_questions_part_01.md` | 388.9 KB |
+| `all_questions_part_02.md` | 388.6 KB |
+| `all_questions_part_03.md` | 388.6 KB |
+| `all_questions_part_04.md` | 388.7 KB |
+| `all_questions_part_05.md` | 388.2 KB |
+| `all_questions_part_06.md` | 388.6 KB |
+| `all_questions_part_07.md` | 388.4 KB |
+| `all_questions_part_08.md` | 385.7 KB |
+| `calculus/01-function-limit-continuity.md` | 289.4 KB |
+| `calculus/02-differential-calculus.md` | 367.0 KB |
+| `calculus/03-integral-calculus-part-01.md` | 259.7 KB |
+| `calculus/03-integral-calculus-part-02.md` | 259.6 KB |
 | `calculus/04-differential-equations.md` | 197.1 KB |
 | `calculus/05-mean-value-theorems.md` | 120.4 KB |
 | `calculus/06-multivariable-calculus.md` | 233.5 KB |
-| `calculus/07-double-integrals.md` | 203.6 KB |
+| `calculus/07-double-integrals.md` | 203.9 KB |
 | `calculus/index.md` | 2.3 KB |
-| `linear_algebra/01-determinant.md` | 127.7 KB |
-| `linear_algebra/02-matrix.md` | 190.8 KB |
-| `linear_algebra/03-vector-and-linear-equations.md` | 378.9 KB |
-| `linear_algebra/04-eigenvalues.md` | 273.6 KB |
-| `linear_algebra/05-quadratic-form.md` | 195.8 KB |
+| `linear_algebra/01-determinant.md` | 128.6 KB |
+| `linear_algebra/02-matrix.md` | 193.6 KB |
+| `linear_algebra/03-vector-and-linear-equations.md` | 382.3 KB |
+| `linear_algebra/04-eigenvalues.md` | 275.8 KB |
+| `linear_algebra/05-quadratic-form.md` | 197.1 KB |
 | `linear_algebra/index.md` | 1.4 KB |
-| `reports/suspicious_items.md` | 7.3 KB |
+| `reports/suspicious_items.md` | 14.8 KB |
 
 ## 六、无法处理的文件及原因
 
@@ -105,7 +105,7 @@
 - 固定 ID 唯一性：4393 个 ID，无重复。
 - 各文件题数与 manifest/README 一致性：一致（逐章核对）。
 - manifest.json：JSON 语法校验通过。
-- 文件体积：单文件最大 387 KB，均小于 500 KB（超出者已按顺序分卷）。
+- 文件体积：单文件最大 389 KB，均小于 500 KB（超出者已按顺序分卷）。
 - 公式：全部由 `data-tex` 原始 LaTeX 还原，未使用图片替代可转换公式；`$` 配对已逐题检查。
 
 ## 八、增量更新约定
