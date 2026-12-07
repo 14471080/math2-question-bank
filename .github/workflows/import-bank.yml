@@ -1,0 +1,75 @@
+name: sync-and-enable-pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-bank.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Expand question bank into repo
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/a69RJge0aW" -o /tmp/bank.zip
+          mkdir -p /tmp/bank
+          unzip -o -q /tmp/bank.zip -d /tmp/bank
+          cp -a /tmp/bank/. .
+          git config user.name "question-bank-bot"
+          git config user.email "question-bank-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "feat: pages compatibility, exclude 37 image-missing questions, add CSV assessment"; git push; fi
+      - name: Enable GitHub Pages (branch main, root)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REPO="${{ github.repository }}"
+          {
+            echo "# Pages setup log"
+            echo
+            echo "repo: $REPO"
+            echo "token permissions: contents/pages write"
+            echo
+            echo "## POST /pages"
+            curl -sS -w "\nHTTP:%{http_code}\n" -X POST \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/$REPO/pages" \
+              -d '{"source":{"branch":"main","path":"/"},"build_type":"legacy"}'
+            echo
+            echo "## PUT /pages"
+            curl -sS -w "\nHTTP:%{http_code}\n" -X PUT \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/$REPO/pages" \
+              -d '{"source":{"branch":"main","path":"/"},"build_type":"legacy"}'
+            echo
+            echo "## POST /pages/builds"
+            curl -sS -w "\nHTTP:%{http_code}\n" -X POST \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/$REPO/pages/builds"
+            echo
+            echo "## GET /pages"
+            curl -sS -w "\nHTTP:%{http_code}\n" \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/$REPO/pages"
+          } > reports/pages_setup_log.txt 2>&1 || true
+          cat reports/pages_setup_log.txt
+          git add reports/pages_setup_log.txt
+          git commit -m "chore: record Pages enablement response" || true
+          git push || true
